@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University - Saqlanganlar</title>
+  <meta name="description" content="Saqlab qo‘yilgan universitetlar ro‘yxati.">
+  <link rel="icon" type="image/png" href="2.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-bg"></div>
+  <div class="site-shell">
+    <header class="topbar">
+      <div class="brand-block">
+        <a href="2.png" target="_blank" rel="noreferrer"><img class="brand-logo" src="2.png" alt="University logo"></a>
+        <div><div class="brand-name">University</div><p class="brand-note">Saqlangan universitetlar</p></div>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Bosh sahifa</a>
+        <a href="universities.html">Oliygohlar</a>
+        <a href="top100.html">Top 100</a>
+        <a href="scholarships.html">Scholarshiplar</a>
+        <a href="news.html">Yangiliklar</a>
+      </nav>
+      <div class="top-actions">
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Bo'limlarni ochish" aria-expanded="false">></button>
+        <div class="nav-menu-panel">
+          <a href="scores.html">Ballar</a>
+          <a href="contests.html">Tanlovlar</a>
+          <a href="favorites.html" class="is-active">Saqlanganlar</a>
+          <a href="compare.html">Taqqoslash</a>
+        </div>
+        <button class="theme-btn" id="theme-toggle" type="button">Tema</button>
+        <a class="premium-link" href="premium.html">Premium</a>
+        <a class="login-link" href="login.html">Kirish</a>
+        <a class="admin-link" id="admin-link" href="admin.html">Admin</a>
+        <span class="user-pill" id="user-pill"></span>
+      </div>
+    </header>
+    <main class="page-content">
+      <section class="features-section">
+        <div class="section-head">
+          <div><span class="section-kicker">Favorites</span><h2>Saqlangan universitetlar</h2></div>
+          <p>Bu sahifada siz belgilagan universitetlar turadi.</p>
+        </div>
+        <div class="university-grid" id="favorites-grid"></div>
+        <div class="empty-registry-state" id="favorites-empty" hidden>Hozircha saqlangan universitet yo‘q.</div>
+      </section>
+    </main>
+  </div>
+  <script src="abt-universities.js"></script>
+  <script src="supabase-config.js"></script>
+  <script src="supabase-app.js"></script>
+  <script src="firebase-config.js"></script>
+  <script type="module" src="firebase-app.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

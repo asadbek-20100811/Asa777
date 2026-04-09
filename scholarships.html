@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University - Scholarshiplar</title>
+  <meta name="description" content="Scholarshiplar, grantlar va xalqaro ta'lim imkoniyatlari bo'yicha maxsus bo'lim.">
+  <meta property="og:title" content="University - Scholarshiplar">
+  <meta property="og:description" content="Scholarshiplar, grantlar va xalqaro ta'lim imkoniyatlari bo'yicha maxsus bo'lim.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="2.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-bg"></div>
+  <div class="site-shell">
+    <header class="topbar">
+      <div class="brand-block">
+        <a href="2.png" target="_blank" rel="noreferrer"><img class="brand-logo" src="2.png" alt="University logo"></a>
+        <div><div class="brand-name">University</div><p class="brand-note">Scholarship katalogi</p></div>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Bosh sahifa</a>
+        <a href="universities.html">Oliygohlar</a>
+        <a href="top100.html">Top 100</a>
+        <a href="scholarships.html" class="is-active">Scholarshiplar</a>
+        <a href="news.html">Yangiliklar</a>
+      </nav>
+      <div class="top-actions">
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Bo'limlarni ochish" aria-expanded="false">></button>
+        <div class="nav-menu-panel">
+          <a href="scores.html">Ballar</a>
+          <a href="contests.html">Tanlovlar</a>
+          <a href="favorites.html">Saqlanganlar</a>
+          <a href="compare.html">Taqqoslash</a>
+        </div>
+        <button class="theme-btn" id="theme-toggle" type="button">Tema</button>
+        <a class="premium-link" href="premium.html">Premium</a>
+        <a class="login-link" href="login.html">Kirish</a>
+        <a class="admin-link" id="admin-link" href="admin.html">Admin</a>
+        <span class="user-pill" id="user-pill" aria-live="polite"></span>
+      </div>
+    </header>
+
+    <main class="page-content">
+      <section class="announcement-bar">
+        <strong>Scholarship tavsiyasi:</strong> deadline yaqin grantlarni avval tekshiring va hujjatlarni ertaroq tayyorlang.
+      </section>
+
+      <section class="features-section">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Scholarship</span>
+            <h2>Grant va stipendiya imkoniyatlari</h2>
+          </div>
+          <p>Talabalar va abituriyentlar uchun eng foydali mahalliy va xalqaro moliyaviy imkoniyatlar bitta sahifada.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="badge">Mahalliy</span>
+            <h3>Davlat granti</h3>
+            <p>Davlat OTMlari bo'yicha grant o'rinlari yo'nalish va ball kesimida beriladi. Ballar sahifasi bilan birga ishlatish qulay.</p>
+          </article>
+          <article class="feature-card">
+            <span class="badge">Xalqaro</span>
+            <h3>Erasmus+ va exchange</h3>
+            <p>Exchange dasturlar, semestr grantlari va hamkor universitetlar orqali xorijda o‘qish imkoniyatlari.</p>
+          </article>
+          <article class="feature-card">
+            <span class="badge">Private</span>
+            <h3>University scholarship</h3>
+            <p>Xususiy universitetlar tomonidan beriladigan merit scholarship, entrance discount va tuition waiver turlari.</p>
+          </article>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="badge recommend">Tavsiya</span>
+            <h3>Hujjatlar checklist</h3>
+            <p>Passport, transcript, recommendation, motivational letter, IELTS/TOEFL va CV tayyor bo‘lsa scholarship olish imkoniyati oshadi.</p>
+          </article>
+          <article class="feature-card">
+            <span class="badge recommend">Deadline</span>
+            <h3>Erta topshirish</h3>
+            <p>Ko‘p grantlarda joylar soni cheklangan bo‘ladi. Deadline kutmasdan topshirish foydali.</p>
+          </article>
+          <article class="feature-card">
+            <span class="badge recommend">Portfolio</span>
+            <h3>Yutuqlarni jamlang</h3>
+            <p>Olimpiada, tanlov, volunteerlik va sertifikatlar scholarship arizada katta rol o‘ynaydi.</p>
+          </article>
+        </div>
+
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Premium</span>
+            <h2>Premium scholarship toolkit</h2>
+          </div>
+          <p id="premium-status-text">Free foydalanuvchi uchun bu blok yopiq turadi, premiumda esa to'liq ochiladi.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card premium-card" data-premium-card>
+            <span class="badge">Deadline</span>
+            <h3>Priority deadline list</h3>
+            <p>Tez yopiladigan grantlar va birinchi topshirish tavsiya etiladigan imkoniyatlar ro'yxati.</p>
+            <div class="premium-lock-note">Premium bilan ochiladi</div>
+          </article>
+          <article class="feature-card premium-card" data-premium-card>
+            <span class="badge">Essay</span>
+            <h3>Motivation letter checklist</h3>
+            <p>Scholarship ariza uchun kerak bo'ladigan essay va hujjat sifati bo'yicha qisqa checklist.</p>
+            <div class="premium-lock-note">Premium bilan ochiladi</div>
+          </article>
+          <article class="feature-card premium-card" data-premium-card>
+            <span class="badge">Priority</span>
+            <h3>Tavsiya etilgan shortlist</h3>
+            <p>Ball, profil va faoliyatingizga mos grantlarni bir joyda kuzatish uchun premium shortlist.</p>
+            <div class="premium-lock-note">Premium bilan ochiladi</div>
+          </article>
+        </div>
+
+        <div class="premium-cta-row">
+          <a class="primary-link" href="premium.html">Premium olish</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div><strong>University</strong><p>Scholarship va grantlar uchun maxsus bo‘lim.</p></div>
+      <div class="footer-links">
+        <a href="index.html">Bosh sahifa</a>
+        <a href="universities.html">Oliygohlar</a>
+        <a href="scholarships.html">Scholarshiplar</a>
+        <a href="news.html">Yangiliklar</a>
+      </div>
+      <div class="site-signature">Asadbek Bahriddinov sayti</div>
+    </footer>
+  </div>
+  <script src="supabase-config.js"></script>
+  <script src="supabase-app.js"></script>
+  <script src="firebase-config.js"></script>
+  <script type="module" src="firebase-app.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

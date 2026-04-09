@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University - Top 100</title>
+  <meta name="description" content="QS World University Rankings 2026 bo'yicha Top 100 global universitetlar ro'yxati.">
+  <link rel="icon" type="image/png" href="2.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-bg"></div>
+  <div class="site-shell">
+    <header class="topbar">
+      <div class="brand-block">
+        <a href="2.png" target="_blank" rel="noreferrer"><img class="brand-logo" src="2.png" alt="University logo"></a>
+        <div>
+          <div class="brand-name">University</div>
+          <p class="brand-note">Top 100 global universitetlar</p>
+        </div>
+      </div>
+
+      <nav class="main-nav">
+        <a href="index.html">Bosh sahifa</a>
+        <a href="universities.html">Oliygohlar</a>
+        <a href="top100.html" class="is-active">Top 100</a>
+        <a href="scholarships.html">Scholarshiplar</a>
+        <a href="news.html">Yangiliklar</a>
+      </nav>
+
+      <div class="top-actions">
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Bo'limlarni ochish" aria-expanded="false">></button>
+        <div class="nav-menu-panel">
+          <a href="scores.html">Ballar</a>
+          <a href="contests.html">Tanlovlar</a>
+          <a href="favorites.html">Saqlanganlar</a>
+          <a href="compare.html">Taqqoslash</a>
+          <a href="apply.html">Ariza topshirish</a>
+        </div>
+        <button class="theme-btn" id="theme-toggle" type="button">Tema</button>
+        <a class="premium-link" href="premium.html">Premium</a>
+        <a class="login-link" href="login.html">Kirish</a>
+        <a class="admin-link" id="admin-link" href="admin.html">Admin</a>
+        <span class="user-pill" id="user-pill"></span>
+      </div>
+    </header>
+
+    <main class="page-content">
+      <section class="top100-hero-section">
+        <div class="top100-hero-copy">
+          <span class="section-kicker">Universitetlar</span>
+          <h1>Top universitetlar va global kampus katalogi</h1>
+          <p>Mamlakat, yo'nalish va reyting signaliga ko'ra universitetlarni o'rganing.</p>
+        </div>
+
+        <form class="top100-filter-panel" id="top100-filter-form">
+          <label>
+            <span>Qidiruv</span>
+            <input id="top100-search" type="text" placeholder="Universitet nomi">
+          </label>
+          <label>
+            <span>Mamlakat</span>
+            <select id="top100-region-filter">
+              <option value="all">Barchasi</option>
+            </select>
+          </label>
+          <label>
+            <span>Yo'nalish</span>
+            <select id="top100-direction-filter">
+              <option value="all">Barchasi</option>
+            </select>
+          </label>
+          <label>
+            <span>Reyting oralig'i</span>
+            <select id="top100-rank-filter">
+              <option value="all">Har qanday</option>
+              <option value="1-10">Top 10</option>
+              <option value="11-25">11-25</option>
+              <option value="26-50">26-50</option>
+              <option value="51-100">51-100</option>
+            </select>
+          </label>
+          <button id="top100-apply-filters" class="primary-btn" type="submit">Filtrlash</button>
+        </form>
+      </section>
+
+      <section class="features-section top100-results-section">
+
+        <div class="official-note">
+          <div>
+            <strong>Rasmiy manba:</strong> QS World University Rankings 2026.
+            Bu bo'lim reference platform vibe'iga yaqin, lekin kontent rasmiy QS ro'yxati asosida alohida tayyorlangan.
+          </div>
+        </div>
+
+        <div class="top100-grid" id="top100-grid"></div>
+        <div class="empty-registry-state" id="top100-empty" hidden>Bu filter bo'yicha universitet topilmadi.</div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>University</strong>
+        <p>Top 100 global universitetlar bo'limi jahon reytingi asosida saralangan alohida katalog.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Bosh sahifa</a>
+        <a href="universities.html">Oliygohlar</a>
+        <a href="top100.html">Top 100</a>
+        <a href="premium.html">Premium</a>
+      </div>
+      <div class="site-signature">Asadbek Bahriddinov sayti</div>
+    </footer>
+  </div>
+
+  <script src="top100-universities.js"></script>
+  <script src="supabase-config.js"></script>
+  <script src="supabase-app.js"></script>
+  <script src="firebase-config.js"></script>
+  <script type="module" src="firebase-app.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

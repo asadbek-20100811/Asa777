@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://universities-uzb.vercel.app/sitemap.xml

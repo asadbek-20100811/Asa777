@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University Login</title>
+  <meta name="description" content="University sayti uchun login va ro'yxatdan o'tish sahifasi.">
+  <link rel="icon" type="image/png" href="2.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-bg"></div>
+
+  <div class="site-shell login-shell">
+    <header class="topbar">
+      <div class="brand-block">
+        <a href="2.png" target="_blank" rel="noreferrer">
+          <img class="brand-logo" src="2.png" alt="University logo">
+        </a>
+        <div>
+          <div class="brand-name">University</div>
+          <p class="brand-note">Kirish sahifasi</p>
+        </div>
+      </div>
+
+      <nav class="main-nav">
+        <a href="index.html">Bosh sahifa</a>
+        <a href="universities.html">Oliygohlar</a>
+        <a href="top100.html">Top 100</a>
+        <a href="scholarships.html">Scholarshiplar</a>
+        <a href="news.html">Yangiliklar</a>
+      </nav>
+
+      <div class="top-actions">
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Bo'limlarni ochish" aria-expanded="false">></button>
+        <div class="nav-menu-panel">
+          <a href="scores.html">Ballar</a>
+          <a href="contests.html">Tanlovlar</a>
+          <a href="favorites.html">Saqlanganlar</a>
+          <a href="compare.html">Taqqoslash</a>
+        </div>
+        <button class="theme-btn" id="theme-toggle" type="button" aria-label="Tema almashtirish">Tema</button>
+        <a class="premium-link" href="premium.html">Premium</a>
+        <a class="login-link" href="index.html">Bosh sahifa</a>
+        <a class="admin-link" id="admin-link" href="admin.html">Admin</a>
+        <span class="user-pill" id="user-pill" aria-live="polite"></span>
+      </div>
+    </header>
+
+    <main class="page-content">
+      <section class="login-split">
+        <aside class="login-showcase">
+          <div class="login-showcase-inner">
+            <span class="section-kicker login-kicker">University Access</span>
+            <h1>Global ta'lim olamiga bitta kabinet orqali kiring.</h1>
+            <p>Top 100 universitetlar, local OTMlar, scholarshiplar, tanlovlar va ariza topshirish jarayonlari bitta platformada boshqariladi.</p>
+
+            <div class="login-orb login-orb-one"></div>
+            <div class="login-orb login-orb-two"></div>
+
+            <div class="login-metrics">
+              <article>
+                <strong>100+</strong>
+                <span>global universitet</span>
+              </article>
+              <article>
+                <strong>200+</strong>
+                <span>mahalliy OTM</span>
+              </article>
+              <article>
+                <strong>Premium</strong>
+                <span>cheksiz tavsiya</span>
+              </article>
+            </div>
+
+            <div class="login-feature-list">
+              <div><strong>Top 100</strong><span>jahon reytinglari va ariza oqimi</span></div>
+              <div><strong>Scholarship</strong><span>deadline va hujjatlar bo'yicha tavsiyalar</span></div>
+              <div><strong>Kabinet</strong><span>saqlanganlar va taqqoslash bir joyda</span></div>
+              <div><strong>Ariza</strong><span>ariza topshirish uchun alohida forma</span></div>
+            </div>
+          </div>
+        </aside>
+
+        <section class="login-panel">
+          <div class="login-panel-head">
+            <span class="section-kicker">Kirish</span>
+            <h2>Tizimga kirish</h2>
+            <p>Account orqali saved universities, premium bo'limlar va ariza topshirish oqimidan foydalaning.</p>
+          </div>
+
+          <div class="auth-card login-modern-card">
+            <div class="auth-tabs">
+              <button class="auth-tab is-active" type="button" data-tab="login">Kirish</button>
+              <button class="auth-tab" type="button" data-tab="signup">Ro'yxatdan o'tish</button>
+            </div>
+
+            <form class="auth-form is-active" id="login-form" data-form="login">
+              <label><span>Email</span><input type="email" id="login-email" placeholder="you@example.com" required></label>
+              <label><span>Parol</span><input type="password" id="login-password" placeholder="Kamida 6 belgi" required></label>
+              <button class="primary-btn full-width" type="submit">Kirish</button>
+            </form>
+
+            <form class="auth-form" id="signup-form" data-form="signup">
+              <label><span>Ism</span><input type="text" id="signup-name" placeholder="Ismingiz" required></label>
+              <label><span>Email</span><input type="email" id="signup-email" placeholder="you@example.com" required></label>
+              <label><span>Parol</span><input type="password" id="signup-password" placeholder="Kamida 6 belgi" required></label>
+              <button class="primary-btn full-width" type="submit">Account yaratish</button>
+            </form>
+
+            <div class="auth-status" id="auth-status">Hozircha tizimga kirilmagan.</div>
+            <button class="secondary-btn full-width" id="logout-btn" type="button">Chiqish</button>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>University</strong>
+        <p>Account orqali saytdan qulayroq foydalanish va kelajakdagi shaxsiy kabinet imkoniyatlari uchun kirish sahifasi.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Bosh sahifa</a>
+        <a href="universities.html">Oliygohlar</a>
+        <a href="news.html">Yangiliklar</a>
+        <a href="scores.html">Ballar</a>
+        <a href="contests.html">Tanlovlar</a>
+      </div>
+      <div class="site-signature">Asadbek Bahriddinov sayti</div>
+    </footer>
+  </div>
+
+  <script src="supabase-config.js"></script>
+  <script src="supabase-app.js"></script>
+  <script src="firebase-config.js"></script>
+  <script type="module" src="firebase-app.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

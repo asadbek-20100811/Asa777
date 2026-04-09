@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University - Premium</title>
+  <meta name="description" content="University Premium tariflari, imkoniyatlari va to'lov sahifasi.">
+  <link rel="icon" type="image/png" href="2.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-bg"></div>
+
+  <div class="site-shell">
+    <header class="topbar">
+      <div class="brand-block">
+        <a href="2.png" target="_blank" rel="noreferrer"><img class="brand-logo" src="2.png" alt="University logo"></a>
+        <div>
+          <div class="brand-name">University</div>
+          <p class="brand-note">Premium imkoniyatlar</p>
+        </div>
+      </div>
+
+      <nav class="main-nav">
+        <a href="index.html">Bosh sahifa</a>
+        <a href="universities.html">Oliygohlar</a>
+        <a href="top100.html">Top 100</a>
+        <a href="scholarships.html">Scholarshiplar</a>
+        <a href="news.html">Yangiliklar</a>
+      </nav>
+
+      <div class="top-actions">
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Bo'limlarni ochish" aria-expanded="false">></button>
+        <div class="nav-menu-panel">
+          <a href="scores.html">Ballar</a>
+          <a href="contests.html">Tanlovlar</a>
+          <a href="favorites.html">Saqlanganlar</a>
+          <a href="compare.html">Taqqoslash</a>
+        </div>
+        <button class="theme-btn" id="theme-toggle" type="button">Tema</button>
+        <a class="premium-link" href="premium.html">Premium</a>
+        <a class="login-link" href="login.html">Kirish</a>
+        <a class="admin-link" id="admin-link" href="admin.html">Admin</a>
+        <span class="user-pill" id="user-pill"></span>
+      </div>
+    </header>
+
+    <main class="page-content">
+      <section class="announcement-bar">
+        <strong>Premium status:</strong> <span id="premium-status-text">Hozir Free tarifdasiz. Premium olsangiz yopiq imkoniyatlar ochiladi.</span>
+      </section>
+
+      <section class="official-note premium-active-note" id="premium-active-note" hidden>
+        <div>
+          <strong>Premium faol:</strong> hisobingizda premium yoqilgan. Cheksiz AI tavsiya, cheksiz saqlash va cheksiz taqqoslash ochilgan.
+        </div>
+      </section>
+
+      <section class="features-section">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Premium</span>
+            <h2>Ko'proq qiymat beradigan pullik tarif</h2>
+          </div>
+          <p>Premium foydalanuvchi uchun ko'proq AI tavsiya, kengaytirilgan shortlist, scholarship toolkit va kuchliroq saqlash imkoniyatlari ochiladi.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="feature-card price-card">
+            <span class="badge">Free</span>
+            <h3>Boshlash uchun</h3>
+            <div class="price-value">0 so'm</div>
+            <div class="price-row"><span>AI tavsiya</span><strong>1 ta</strong></div>
+            <div class="price-row"><span>Saqlanganlar</span><strong>3 ta</strong></div>
+            <div class="price-row"><span>Taqqoslash</span><strong>2 ta</strong></div>
+            <div class="price-row"><span>Scholarship toolkit</span><strong>Yopiq</strong></div>
+          </article>
+
+          <article class="feature-card price-card featured-plan">
+            <span class="badge">Premium</span>
+            <h3>Ko'proq imkoniyat</h3>
+            <div class="price-value">Siz belgilagan tarif</div>
+            <div class="price-row"><span>AI tavsiya</span><strong>Cheksiz</strong></div>
+            <div class="price-row"><span>Saqlanganlar</span><strong>Cheksiz</strong></div>
+            <div class="price-row"><span>Taqqoslash</span><strong>Cheksiz</strong></div>
+            <div class="price-row"><span>Scholarship toolkit</span><strong>Ochiq</strong></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="features-section">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Nimalar ochiladi</span>
+            <h2>Premium bilan aktiv bo'ladigan bo'limlar</h2>
+          </div>
+          <p>Bu bloklar foydalanuvchi Premium bo'lsa avtomatik faol bo'ladi.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card premium-card" data-premium-card>
+            <span class="badge">AI+</span>
+            <h3>Kengaytirilgan tavsiya</h3>
+            <p>Cheksiz AI tavsiya, balansli shortlist va o'zingizga mos variantlar.</p>
+            <div class="premium-lock-note">Premium bilan ochiladi</div>
+          </article>
+          <article class="feature-card premium-card" data-premium-card>
+            <span class="badge">Save+</span>
+            <h3>Cheksiz saqlash va tanlash</h3>
+            <p>Universitetlarni cheksiz saqlab, keyinroq ularni tez qayta ko'rish.</p>
+            <div class="premium-lock-note">Premium bilan ochiladi</div>
+          </article>
+          <article class="feature-card premium-card" data-premium-card>
+            <span class="badge">Toolkit</span>
+            <h3>Scholarship premium bloklari</h3>
+            <p>Deadline va hujjatlar bo'yicha chuqurroq premium bo'limlar.</p>
+            <div class="premium-lock-note">Premium bilan ochiladi</div>
+          </article>
+        </div>
+      </section>
+
+      <section class="features-section" id="premium-payment-section">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">To'lov</span>
+            <h2>Click yoki Payme orqali to'lash</h2>
+          </div>
+          <p>Admin panelda payment linklar kiritilgach, foydalanuvchi shu yerdan to'lov sahifasiga o'tadi.</p>
+        </div>
+
+        <div class="payment-grid">
+          <article class="feature-card payment-card">
+            <span class="badge">Click</span>
+            <h3>Click orqali to'lash</h3>
+            <p>Click payment link bo'lsa, tugma sizni rasmiy to'lov sahifasiga olib boradi.</p>
+            <button class="primary-btn full-width" type="button" data-payment-provider="click">Click bilan to'lash</button>
+          </article>
+          <article class="feature-card payment-card">
+            <span class="badge">Payme</span>
+            <h3>Payme orqali to'lash</h3>
+            <p>Payme payment link bo'lsa, tugma rasmiy to'lov oynasini ochadi.</p>
+            <button class="primary-btn full-width" type="button" data-payment-provider="payme">Payme bilan to'lash</button>
+          </article>
+        </div>
+
+        <div class="official-note">
+          <div>
+            <strong>Muhim:</strong> to'lovdan keyin premiumni avtomatik ochish uchun Click/Payme merchant API yoki webhook kerak bo'ladi.
+            Hozirgi variantda to'lov linklari ishlaydi, premiumni esa admin paneldan tez yoqish mumkin.
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>University</strong>
+        <p>Premium tarif orqali saytni monetizatsiya qilish va foydalanuvchi uchun ko'proq qiymat berish sahifasi.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Bosh sahifa</a>
+        <a href="premium.html">Premium</a>
+        <a href="universities.html">Oliygohlar</a>
+        <a href="scholarships.html">Scholarshiplar</a>
+      </div>
+      <div class="site-signature">Asadbek Bahriddinov sayti</div>
+    </footer>
+  </div>
+
+  <script src="supabase-config.js"></script>
+  <script src="supabase-app.js"></script>
+  <script src="firebase-config.js"></script>
+  <script type="module" src="firebase-app.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
